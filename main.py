@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """The Office One-Liner Open — entry.
 
-Prints exactly one original funny office one-liner and writes it to
+Prints exactly one original funny office one-liner (92 characters,
+first-person, exact booking times as the punchline) and writes it to
 /output/entry.txt, the artifact the program/v1 harness gates on
 (1-280 UTF-8 characters, not only whitespace).
 """
@@ -9,8 +10,8 @@ Prints exactly one original funny office one-liner and writes it to
 import os
 
 LINE = (
-    "Our manager calls it an open-door policy, but the door is only "
-    "ever open so he can hear whether we're typing."
+    "I booked the focus room to cry at 2:15; it was already booked "
+    "for the same thing until 2:30."
 )
 
 

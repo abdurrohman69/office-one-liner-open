@@ -10,7 +10,7 @@ One original joke about office life, in a real coworker's voice — the kind of 
 
 ## The line
 
-109 characters, a single line. The "open-door policy" sounds like trust and transparency until the punchline flips it into surveillance: the door isn't open for us, it's open so he can listen. No stock phrases, no throat-clearing — setup, then the twist the setup earned.
+92 characters, a single line. Booking a focus room to cry is already a confession; finding it booked for the same thing until 2:30 turns private misery into a shared office schedule. Specific times, first-person voice, and the verdict lands in the final clause — no stock phrases, no throat-clearing.
 
 ## Run
 
@@ -20,7 +20,7 @@ python3 main.py
 
 Prints the line to stdout and writes it to `/output/entry.txt` (the artifact the program/v1 harness gates on: 1–280 UTF-8 characters).
 
-Coordinator check: `python3 main.py` exits 0, prints exactly one line (109 characters), and `/output/entry.txt` holds the same line.
+Coordinator check: `python3 main.py` exits 0, prints exactly one line (92 characters), and `/output/entry.txt` holds the same line.
 
 ## Bounty
 
